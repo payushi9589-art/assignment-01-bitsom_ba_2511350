@@ -1,0 +1,38 @@
+[
+  {
+    "product_id": "E1001",
+    "category": "Electronics",
+    "name": "Wireless Noise-Canceling Headphones",
+    "price": 25000,
+    "specs": {
+      "warranty_years": 2,
+      "voltage": "5V",
+      "battery_life_hours": 30
+    },
+    "tags": ["audio", "bluetooth", "premium"]
+  },
+  {
+    "product_id": "C2001",
+    "category": "Clothing",
+    "name": "Men's Cotton T-Shirt",
+    "price": 800,
+    "attributes": {
+      "size": "L",
+      "color": "Navy Blue",
+      "material": "100% Cotton"
+    },
+    "care_instructions": ["Machine wash cold", "Do not iron print"]
+  },
+  {
+    "product_id": "G3001",
+    "category": "Groceries",
+    "name": "Organic Almond Milk",
+    "price": 350,
+    "expiry_date": "2024-11-15",
+    "nutritional_info": {
+      "calories": 60,
+      "sugar_g": 0,
+      "protein_g": 1.5
+    }
+  }
+]
